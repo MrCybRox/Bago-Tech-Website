@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Bagotech</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<main>
+
+<div class="wrap top rise"><h1>Let's talk about your project</h1><p>Fill in the form, then send it by email or WhatsApp.</p></div>
+<section class="wrap split" style="align-items:start">
+ <form class="card glass" id="contact-form">
+  <div class="row"><label>Your name<input name="name" required></label><label>Email<input name="email" type="email" required></label></div>
+  <label>What do you need?</label><div class="chips" id="svc"></div>
+  <label>Project details<textarea name="message" rows="5" required></textarea></label>
+  <div class="actions"><button class="btn primary" value="mail">Send by email</button><button class="btn" value="wa">Send on WhatsApp</button></div>
+  <p id="note" role="status" style="margin-top:14px"></p>
+ </form>
+ <div>
+  <div class="info glass spot" data-icon="mail"><div><h3>Email</h3><p id="c-mail"></p></div></div>
+  <div class="info glass spot" data-icon="phone"><div><h3>Phone</h3><p id="c-phone"></p></div></div>
+  <div class="info glass spot" data-icon="pin"><div><h3>Studio</h3><p id="c-addr"></p></div></div>
+ </div>
+</section>
+</main>
+<script src="assets/logo-data.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
